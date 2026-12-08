@@ -23,6 +23,7 @@ import com.thelightphone.lp3Keyboard.ui.SecondRow
 import com.thelightphone.lp3Keyboard.ui.SpecialKey
 import com.thelightphone.lp3Keyboard.ui.ThirdRow
 import com.thelightphone.lp3Keyboard.ui.viewmodel.BeAzertyLp3KeyboardViewModel
+import com.thelightphone.lp3Keyboard.ui.viewmodel.ElStandardLp3KeyboardViewModel
 import com.thelightphone.lp3Keyboard.ui.viewmodel.EnColemakLp3KeyboardViewModel
 import com.thelightphone.lp3Keyboard.ui.viewmodel.EnQwertyLp3KeyboardViewModel
 import com.thelightphone.lp3Keyboard.ui.viewmodel.FrAzertyLp3KeyboardViewModel
@@ -42,7 +43,8 @@ enum class LayoutRegistryItem(
     EnQwerty(Locale.ENGLISH, "qwerty", "QWERTY (English)"),
     EnColemak(Locale.ENGLISH, "colemak", "Colemak (English)"),
     FrAzerty(Locale.FRENCH, "azerty", "AZERTY (French)"),
-    BeAzerty(Locale("nl", "BE"), "azerty", "AZERTY (Belgium)")
+    BeAzerty(Locale("nl", "BE"), "azerty", "AZERTY (Belgium)"),
+    ElStandard(Locale.forLanguageTag("el"), "standard", "Standard (Greek)")
     ;
 
     val uniqueId: String = "${locale}_$variant"
@@ -94,6 +96,14 @@ fun <SwipeResultType> LayoutRegistryItem.buildRootViewModel(
         )
 
         LayoutRegistryItem.BeAzerty -> BeAzertyLp3KeyboardViewModel(
+            passedCallback,
+            swipeCallback,
+            haptic,
+            optionsForLayout,
+            keyboardOptionsFlow
+        )
+
+        LayoutRegistryItem.ElStandard -> ElStandardLp3KeyboardViewModel(
             passedCallback,
             swipeCallback,
             haptic,

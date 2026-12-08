@@ -168,5 +168,48 @@ object EnShared {
         'z'.code to listOf(
             listOf('ž', 'ź', 'ż'),
         ),
+        // Greek
+        'Α'.code to listOf(
+            listOf('Ά'),
+        ),
+        'α'.code to listOf(
+            listOf('ά'),
+        ),
+        'Ε'.code to listOf(
+            listOf('Έ'),
+        ),
+        'ε'.code to listOf(
+            listOf('έ'),
+        ),
+        'Η'.code to listOf(
+            listOf('Ή'),
+        ),
+        'η'.code to listOf(
+            listOf('ή'),
+        ),
+        'Ι'.code to listOf(
+            listOf('Ί', 'Ϊ'),
+        ),
+        'ι'.code to listOf(
+            listOf('ί', 'ϊ', 'ΐ'),
+        ),
+        'Ο'.code to listOf(
+            listOf('Ό'),
+        ),
+        'ο'.code to listOf(
+            listOf('ό'),
+        ),
+        'Υ'.code to listOf(
+            listOf('Ύ', 'Ϋ'),
+        ),
+        'υ'.code to listOf(
+            listOf('ύ', 'ϋ', 'ΰ'),
+        ),
+        'Ω'.code to listOf(
+            listOf('Ώ'),
+        ),
+        'ω'.code to listOf(
+            listOf('ώ'),
+        ),
     )
 }
